@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+        <head>
+            <meta charset="utf-8">
+            <title>Fandom Page</title>
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Nunito:ital,wght@0,1000;1,1000&display=swap" rel="stylesheet">
+            <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&family=Quicksand:wght@500&family=Pacifico&family=Baloo+2:wght@600&family=Fredoka:wght@500&family=Gloria+Hallelujah&family=Comic+Neue:wght@500&display=swap" rel="stylesheet">
+            <style>
+                body {
+                background-image: radial-gradient(circle,#afcef7,#fffbf0);
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                }
+                * {box-sizing: border-box}
+                .navbar {
+                width: 100%;
+                background-color: #fff7bb;
+                overflow: auto;
+                }
+                .navbar a {
+                float: left;
+                padding: 20px;
+                color: rgb(255, 255, 255);
+                text-shadow: 2px 2px 5px rgb(54, 54, 54);
+                text-decoration: none;
+                font-size: 16px;
+                width: 20%;
+                text-align: center;
+                font-family: 'Courier New', Courier, monospace;
+                }
+                .navbar a:hover {
+                background-color:#fffce9;
+                border-radius: 20px;
+                }
+                .navbar a.active {
+                background-color:#fcf1a5;
+                }
+                @media screen and (max-width: 500px) {
+                .navbar a {
+                float: none;
+                display: block;
+                width: 100%;
+                text-align: left;
+                }
+                }
+                .Title {
+                color: white;
+                font-size: 38px;
+                font-family:'Nunito', sans-serif;
+                padding: 0px;
+                text-shadow: 1px 1px 3px rgb(88, 88, 88);
+                text-align: center;
+                margin-top: -30px;
+                }
+                .Title2 {
+                color: rgb(31, 32, 31);
+                font-size: 25px;
+                font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                padding: -10px;
+                text-shadow: 1px 1px 3px rgb(88, 88, 88);
+                text-align: left;
+                margin-top: 80px;
+                margin-left: 100px;
+                }
+                .BND {
+                display: inline-block;
+                vertical-align: top;
+                background-color: #c6d9f3;
+                border-radius: 30px;
+                box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+                padding: 20px;
+                width: 1120px;
+                height: 650px;
+                margin-left: 80px;
+                margin-top: 20px;
+                text-align: center;
+                text-align: justify;
+                transition: 0.3s ease;
+                position: relative;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                }
+                .BND:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+                } 
+                .Text {
+                padding: 0px;
+                color: #7495e9;
+                font-family:'Fredoka', sans-serif;
+                font-size: 35px;
+                margin-left: 30px;
+                }
+                .BNDpic{
+                padding: 0px;
+                margin-top: -270px;
+                margin-left: 440px;
+                }
+                .Text10 {
+                padding: -10px;
+                color: #171718;
+                font-family:Georgia, 'Times New Roman', Times, serif;
+                font-size: 30px;
+                margin-left: 20px;
+                margin-top: -530px;
+                line-height: 0.6;
+                }
+                .ENHY {
+                display: inline-block;
+                vertical-align: top;
+                background-color: #5c94e2;
+                border-radius: 30px;
+                box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+                padding: 20px;
+                width: 1120px;
+                height: 650px;
+                margin-left: 700px;
+                margin-top: 80px;
+                text-align: center;
+                text-align: justify;
+                transition: 0.3s ease;
+                position: relative;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                }
+                .ENHY:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+                } 
+                .Text2 {
+                padding: 0px;
+                color: #c1cff3;
+                font-family:'Fredoka', sans-serif;
+                font-size: 35px;
+                text-align: right;
+                margin-right: 20px;
+                margin-top: -40px;
+                }
+                .ENpic{
+                padding: 0px;
+                margin-top: -135px;
+                margin-left: -150px;
+                }
+                .Text11 {
+                padding: -10px;
+                color: #171718;
+                font-family:Georgia, 'Times New Roman', Times, serif;
+                font-size: 30px;
+                text-align: right;
+                margin-right: 10px;
+                margin-top: -630px;
+                line-height: 0.6;
+                }
+                .TWS {
+                display: inline-block;
+                vertical-align: top;
+                background-color: #b4d8e9;
+                border-radius: 30px;
+                box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+                padding: 20px;
+                width: 1120px;
+                height: 650px;
+                margin-left: 80px;
+                margin-top: 120px;
+                text-align: center;
+                text-align: justify;
+                transition: 0.3s ease;
+                position: relative;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                }
+                .TWS:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+                } 
+                .Text3 {
+                padding: -10px;
+                color: #eefdff;
+                font-family:'Fredoka', sans-serif;
+                font-size: 40px;
+                margin-left: 860px;
+                margin-top: -40px;
+                }
+                .TWSpic{
+                padding: 0px;
+                margin-top: -236px;
+                margin-left: -30px;
+                }
+                .Text12 {
+                padding: -10px;
+                color: #171718;
+                font-family:Georgia, 'Times New Roman', Times, serif;
+                font-size: 30px;
+                text-align: right;
+                margin-right: 0px;
+                margin-top: -530px;
+                line-height: 0.6;
+                }
+                .ZB1 {
+                display: inline-block;
+                vertical-align: top;
+                background-color: #e0f5f8;
+                border-radius: 30px;
+                box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+                padding: 20px;
+                width: 1120px;
+                height: 650px;
+                margin-left: 700px;
+                margin-top: 120px;
+                text-align: center;
+                text-align: justify;
+                transition: 0.3s ease;
+                position: relative;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                }
+                .ZB1:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+                } 
+                .Text4 {
+                padding: -10px;
+                color: #92d3df;
+                font-family:'Fredoka', sans-serif;
+                font-size: 35px;
+                margin-left: 30px;
+                margin-top: -30px;
+                }
+                .ZBpic{
+                padding: 0px;
+                margin-top: -160px;
+                margin-left: 450px;
+                }
+                .Text13 {
+                padding: -10px;
+                color: #171718;
+                font-family:Georgia, 'Times New Roman', Times, serif;
+                font-size: 30px;
+                margin-left: 20px;
+                margin-top: -580px;
+                line-height: 0.6;
+                }
+                .Title3 {
+                color: rgb(31, 32, 31);
+                font-size: 30px;
+                font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                padding: 0px;
+                text-shadow: 1px 1px 3px rgb(88, 88, 88);
+                text-align: left;
+                margin-top: 220px;
+                margin-left: 1140px;
+                }
+                .TW {
+                display: inline-block;
+                vertical-align: top;
+                background-color: #93ebdc;
+                border-radius: 30px;
+                box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+                padding: 20px;
+                width: 1120px;
+                height: 650px;
+                margin-left: 80px;
+                margin-top: 120px;
+                text-align: center;
+                text-align: justify;
+                transition: 0.3s ease;
+                position: relative;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                }
+                .TW:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+                } 
+                .Text5 {
+                padding: -10px;
+                color: #e65b43;
+                font-family:'Fredoka', sans-serif;
+                font-size: 28px;
+                margin-left: 30px;
+                margin-top: -30px;
+                }
+                .TWposter{
+                padding: 0px;
+                margin-top: -100px;
+                margin-left: -210px;
+                rotate: -5deg;
+                }
+                .Text14 {
+                padding: -10px;
+                color: #171718;
+                font-family:Georgia, 'Times New Roman', Times, serif;
+                font-size: 30px;
+                margin-left: 340px;
+                margin-top: -540px;
+                line-height: 0.6;
+                }
+                .LR {
+                display: inline-block;
+                vertical-align: top;
+                background-color: #b7e4f1;
+                border-radius: 30px;
+                box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+                padding: 20px;
+                width: 1120px;
+                height: 650px;
+                margin-left: 700px;
+                margin-top: 120px;
+                text-align: center;
+                text-align: justify;
+                transition: 0.3s ease;
+                position: relative;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                }
+                .LR:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+                } 
+                .Text6 {
+                padding: -10px;
+                color: #fdf689;
+                font-family:'Fredoka', sans-serif;
+                font-size: 35px;
+                margin-left: 500px;
+                margin-top: -30px;
+                }
+                .LRposter{
+                padding: 0px;
+                margin-top: -70px;
+                margin-left: -180px;
+                rotate: 4deg;
+                }
+                .Text15 {
+                padding: -10px;
+                color: #171718;
+                font-family:Georgia, 'Times New Roman', Times, serif;
+                font-size: 29px;
+                margin-right: 20px;
+                margin-top: -610px;
+                line-height: 0.6;
+                text-align: right;
+                }
+                .FBC {
+                display: inline-block;
+                vertical-align: top;
+                background-color: #79aff7;
+                border-radius: 30px;
+                box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+                padding: 20px;
+                width: 1120px;
+                height: 650px;
+                margin-left: 80px;
+                margin-top: 120px;
+                text-align: center;
+                text-align: justify;
+                transition: 0.3s ease;
+                position: relative;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                }
+                .FBC:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+                } 
+                .Text7 {
+                padding: -10px;
+                color: #c2d4f1;
+                font-family:'Fredoka', sans-serif;
+                font-size: 35px;
+                margin-left: 30px;
+                margin-top: -30px;
+                }
+                .FBCposter{
+                padding: 0px;
+                margin-top: -65px;
+                margin-left: 630px;
+                rotate: -4deg;
+                }
+                .Text16 {
+                padding: -10px;
+                color: #171718;
+                font-family:Georgia, 'Times New Roman', Times, serif;
+                font-size: 29px;
+                margin-left: 20px;
+                margin-top: -650px;
+                line-height: 0.6;
+                }
+                .Title4 {
+                color: rgb(31, 32, 31);
+                font-size: 30px;
+                font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                padding: 0px;
+                text-shadow: 1px 1px 3px rgb(88, 88, 88);
+                text-align: left;
+                margin-top: 220px;
+                margin-left: 125px;
+                }
+                .HL {
+                display: inline-block;
+                vertical-align: top;
+                background-color: #fcecab;
+                border-radius: 30px;
+                box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+                padding: 20px;
+                width: 1120px;
+                height: 650px;
+                margin-left: 700px;
+                margin-top: 120px;
+                text-align: center;
+                text-align: justify;
+                transition: 0.3s ease;
+                position: relative;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                }
+                .HL:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+                } 
+                .Text8 {
+                padding: -10px;
+                color: #8bb5f5;
+                font-family:'Fredoka', sans-serif;
+                font-size: 35px;
+                margin-left: 20px;
+                margin-top: -30px;
+                }
+                .HLposter{
+                padding: 0px;
+                margin-top: -115px;
+                margin-left: -110px;
+                rotate: 2deg;
+                }
+                .Text17 {
+                padding: -10px;
+                color: #171718;
+                font-family:Georgia, 'Times New Roman', Times, serif;
+                font-size: 29px;
+                margin-right: 20px;
+                margin-top: -560px;
+                line-height: 0.6;
+                text-align: right;
+                }
+                .WIFTY {
+                display: inline-block;
+                vertical-align: top;
+                background-color: #a3b0f8;
+                border-radius: 30px;
+                box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+                padding: 20px;
+                width: 1120px;
+                height: 650px;
+                margin-left: 80px;
+                margin-top: 120px;
+                text-align: center;
+                text-align: justify;
+                transition: 0.3s ease;
+                position: relative;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                }
+                .WIFTY:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+                } 
+                .Text9 {
+                padding: -10px;
+                color: #5370f0;
+                font-family:'Fredoka', sans-serif;
+                font-size: 35px;
+                margin-left: 150px;
+                margin-top: -20px;
+                }
+                .WIFTYposter{
+                padding: 0px;
+                margin-top: -100px;
+                margin-left: 580px;
+                rotate: -3deg;
+                }
+                .Text18 {
+                padding: -10px;
+                color: #171718;
+                font-family:Georgia, 'Times New Roman', Times, serif;
+                font-size: 29px;
+                margin-left: 20px;
+                margin-top: -560px;
+                line-height: 0.6;
+                }
+            </style>
+        </head>
+        <body>
+            <div class="navbar">
+            <a href="Home page.html">Home</a>
+            <a href="Author's page.html">About Author</a>
+            <a href="Interest page.html">Interests</a>
+            <a class="active" href="Fandom page.html">Fandom</a>
+            <a href="Contacts page.html">Contacts</a>
+            </div>
+
+            <div class="Title">
+            <h1>₊˚⊹⋆ Groups & Dramas I Love ! ♡ˎˊ˗</h1>
+            </div>
+
+            <div class="Title2">
+            <h1>✧ K-POP GROUPS★🎸🎧⋆｡ °⋆</h1>
+            </div>
+
+            <div class="BND">
+            <div class="Text">
+            <h1>BOYNEXTDOOR</h1>
+            </div>
+            <div class="BNDpic">
+            <img src="C:\Users\Desiree\Downloads\images/BND.png" alt="BND" width="750">
+            </div>
+            <div class="Text10">
+            <p>A rookie group under KOZ Entertainment</p>
+            <p> that debuted on May 30, 2023. They’re</p>
+            <p>known for their fun, youthful vibe</p>
+            <p>and songs that feel super relatable.<p> 
+            <p>Their music and performances give 
+            <p>off that fresh, boy-next-door</p>
+            <p>charm that makes them stand out.</p>
+            </div>
+            </div>
+
+            <div class="ENHY">
+            <div class="Text2">
+            <h1>ENHYPEN</h1>
+            </div>
+            <div class="ENpic">
+            <img src="C:\Users\Desiree\Downloads\images/ENpic.png" alt="ENpic" width="720">
+            </div>
+            <div class="Text11">
+            <p>A 7-member group formed through the survival</p>
+            <p>show I-LAND. They debuted on November 30,</p>
+            <p>2020 under BELIFT LAB and have been making</p>
+            <p> waves ever since. With their powerful</p>
+            <p>performances, unique concepts, and amazing</p>
+            <p>music, they’ve captured the hearts of fans</p>
+            <p> all over the world</p>
+            </div>
+            </div>
+
+            <div class="TWS">
+            <div class="Text3">
+            <h1>TWS</h1>
+            </div>
+            <div class="TWSpic">
+            <img src="C:\Users\Desiree\Downloads\images/TWSpic.png" alt="TWSpic" width="720">
+            </div>
+            <div class="Text12">
+            <p>A boy group under Pledis Entertainment that debuted</p> 
+            <p>on January 22, 2024. They have a bright and youthful</p>
+            <p>concept, and their music gives off a fresh,</p>
+            <p>feel-good vibe. Even as rookies, they’ve</p>
+            <p>already caught a lot of attention for their</p>
+            <p>energy and charm.</p>
+            </div>
+            </div>
+
+            <div class="ZB1">
+            <div class="Text4">
+            <h1>ZEROBASEONE</h1>
+            </div>
+            <div class="ZBpic">
+            <img src="C:\Users\Desiree\Downloads\images/ZBpic.png" alt="ZBpic" width="700">
+            </div>
+            <div class="Text13">
+            <p>A 9-member boy group formed through the survival show</p>
+            <p>Boys Planet. They debuted on July 10, 2023 under</p>
+            <p>WAKEONE Entertainment. With their strong</p>
+            <p>performances, visuals,and lovable</p> 
+            <p>personalities, they’ve quickly become one</p>
+            <p>of the standout 5th gen groups.</p>
+            </div>
+            </div>
+
+            <div class="Title3">
+            <h1>˗ˏˋ ★ ˎˊ˗🎬K-DRAMAS ✧</h1>
+            </div>
+
+            <div class="TW">
+            <div class="Text5">
+            <h1>TWINKLING WATERMELON 🍉</h1>
+            </div>
+            <div class="TWposter">
+            <img src="C:\Users\Desiree\Downloads\images/TWposter.png" alt="TWposter" width="640">
+            </div>
+            <div class="Text14">
+            <p>Twinkling Watermelon is one of those K-dramas that</p>
+            <p>really left a mark on me. The story follows a CODA</p>
+            <p>student who travels back to 1995, where he meets his</p> 
+            <p>younger parents and ends up forming a band. I loved</p>
+            <p>how it mixed music, family, and friendship in such a</p>
+            <p>heartfelt way. It’s emotional, inspiring, and honestly</p>
+            <p>one of those shows that stays with you even after you</p>
+            <p>finish it.</p>
+            </div>
+            </div>
+
+            <div class="LR">
+            <div class="Text6">
+            <h1>LOVELY RUNNER</h1>
+            </div>
+            <div class="LRposter">
+            <img src="C:\Users\Desiree\Downloads\images/LRposter.png" alt="LRposter" width="660">
+            </div>
+            <div class="Text15">
+            <p>Lovely Runner quickly became one of my favorite</p>
+            <p>K-dramas because of its sweet yet emotional storyline.</p>
+            <p> It’s about a devoted fan who gets the chance to go back</p>
+            <p>in time to save her idol, and along the way, it shows</p>
+            <p>how love, fate, and second chances can change</p>
+            <p>everything. I loved the mix of romance,</p>
+            <p>heart-fluttering moments, and the way it made me root</p>
+            <p>so hard for the characters. It’s the kind of drama that</p>
+            <p>made me laugh, cry, and fall in love all at once.</p>
+            </div>
+            </div>
+
+            <div class="FBC">
+            <div class="Text7">
+            <h1>FAMILY BY CHOICE</h1>
+            </div>
+            <div class="FBCposter">
+            <img src="C:\Users\Desiree\Downloads\images/FBCposter.png" alt="FBCposter" width="690">
+            </div>
+            <div class="Text16">
+            <p>Family by Choice is a touching K-drama that really shows</p>
+            <p>the meaning of family beyond blood. It follows people</p>
+            <p>from different backgrounds who come together and form</p>
+            <p>their own bond, proving that love, trust, and care can</p>
+            <p>build a true family. I loved how heartfelt and comforting</p>
+            <p>the story was—it made me laugh, tear up, and reflect on</p> 
+            <p>the relationships in my own life. It’s the kind of drama</p>
+            <p>that feels warm and healing, like a hug in series form.</p>
+            </div>
+            </div>
+
+            <div class="Title4">
+            <h1>✧ C-DRAMAS🎥 ୭ ˚. ᵎᵎ</h1>
+            </div>
+
+            <div class="HL">
+            <div class="Text8">
+            <h1>HIDDEN LOVE</h1>
+            </div>
+            <div class="HLposter">
+            <img src="C:\Users\Desiree\Downloads\images/HLposter.png" alt="HLposter" width="650">
+            </div>
+            <div class="Text17">
+            <p>Hidden Love is such a sweet and heart-fluttering</p>
+            <p>C-drama that instantly became one of my favorites.</p>
+            <p>It tells the story of Sang Zhi, a girl who secretly</p> 
+            <p>admires her brother’s friend Duan Jiaxu, and how</p>
+            <p>their relationship slowly grows over time. I loved</p>
+            <p>how it captured the innocence of first love mixed</p>
+            <p>with the warmth of growing up and finding someone</p>
+            <p>who truly cares. It’s wholesome, romantic, and the</p>
+            <p>kind of drama that just makes you smile all the way</p>
+            <p>through.</p>
+            </div>
+            </div>
+
+            <div class="WIFTY">
+            <div class="Text9">
+            <h1>WHEN I FLY TOWARDS YOU</h1>
+            </div>
+            <div class="WIFTYposter">
+            <img src="C:\Users\Desiree\Downloads\images/WIFTYposter.png" alt="WIFTYposter" width="620">
+            </div>
+            <div class="Text18">
+            <p>When I Fly Towards You is such a wholesome and</p> 
+            <p>feel-good C-drama that made me smile from start to</p>
+            <p>finish. It follows the story of Su Zaizai and Zhang</p>
+            <p>Lurang as they grow from classmates to something</p>
+            <p>more, capturing the sweetness of youth and first love.</p>
+            <p>I loved how lighthearted yet meaningful it was,</p>
+            <p>showing the ups and downs of friendship,</p>
+            <p>self-discovery, and young romance. It’s the kind of</p>
+            <p>drama that feels comforting, like a warm memory you</p>
+            <p>want to hold onto</p>
+            </div>
+            </div>
+
+        </body>
+</html>  

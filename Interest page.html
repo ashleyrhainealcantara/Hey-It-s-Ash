@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+        <head>
+            <meta charset="utf-8">
+            <title>Interests Page</title>
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Nunito:ital,wght@0,1000;1,1000&display=swap" rel="stylesheet">
+            <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&family=Quicksand:wght@500&family=Pacifico&family=Baloo+2:wght@600&family=Fredoka:wght@500&family=Gloria+Hallelujah&family=Comic+Neue:wght@500&display=swap" rel="stylesheet">
+            <style>
+                body {
+                background-image:linear-gradient(to bottom right, #fffbf0, #fffbd2);;
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                }
+                * {box-sizing: border-box}
+                .navbar {
+                width: 100%;
+                background-color: #fff7bb;
+                overflow: auto;
+                }
+                .navbar a {
+                float: left;
+                padding: 20px;
+                color: rgb(255, 255, 255);
+                text-shadow: 2px 2px 5px rgb(54, 54, 54);
+                text-decoration: none;
+                font-size: 16px;
+                width: 20%;
+                text-align: center;
+                font-family: 'Courier New', Courier, monospace;
+                }
+                .navbar a:hover {
+                background-color:#fffce9;
+                border-radius: 20px;
+                }
+                .navbar a.active {
+                background-color:#fcf1a5;
+                }
+                @media screen and (max-width: 500px) {
+                .navbar a {
+                float: none;
+                display: block;
+                width: 100%;
+                text-align: left;
+                }
+                }
+                .Title {
+                color: white;
+                font-size: 48px;
+                font-family:'Nunito', sans-serif;
+                padding: 0px;
+                text-shadow: 1px 1px 3px rgb(88, 88, 88);
+                text-align: center;
+                margin-top: -1960px;
+                }
+                .NotebookDance {
+                display: block;
+                margin-left: 60px;
+                margin-right: 0px;
+                width: 85%;
+                margin-top: 30px;
+                }
+                .MusicLaptop {
+                display: block;
+                margin-left: 60px;
+                margin-right: 0px;
+                width: 85%;
+                margin-top: 380px;
+                }
+                .PassportTravel {
+                display: block;
+                margin-left: 60px;
+                margin-right: 0px;
+                width: 85%;
+                margin-top: 760px;
+                }
+                .CamPic {
+                display: block;
+                margin-left: 60px;
+                margin-right: 0px;
+                width: 85%;
+                margin-top: 180px;
+                }
+                .Text1 {
+                color:#2b2a29;
+                padding: 0px;
+                font-size: 20px;
+                font-family: cursive;
+                margin-left: 380px;
+                margin-top: 300px;
+                line-height: 0.7;
+                }
+                .Text2 {
+                color:#1f1e1d;
+                padding: 0px;
+                font-size: 15px;
+                font-family: 'Fredoka', sans-serif;
+                margin-left: 680px;
+                margin-top: 150px;
+                rotate: -1deg;
+                }
+                .Text3 {
+                color:#2b2a29;
+                padding: 0px;
+                font-size: 17px;
+                font-family: cursive;
+                margin-left: 680px;
+                margin-top: 10px;
+                }
+                .Text4 {
+                color:#1f1e1d;
+                padding: 0px;
+                font-size: 11px;
+                font-family: 'Fredoka', sans-serif;
+                margin-left: 380px;
+                margin-top: 190px;
+                rotate: 2deg;
+                }
+                .Text5 {
+                color:#2b2a29;
+                padding: 0px;
+                font-size: 15px;
+                font-family: cursive;
+                margin-left: 380px;
+                margin-top: -30px;
+                }
+                .Text6 {
+                color:#1f1e1d;
+                padding: 0px;
+                font-size: 11px;
+                font-family: 'Fredoka', sans-serif;
+                margin-left: 1230px;
+                margin-top: -540px;
+                rotate: 2deg;
+                }
+                .Text7 {
+                color:#1f1e1d;
+                padding: 0px;
+                font-size: 11px;
+                font-family: 'Fredoka', sans-serif;
+                margin-left: 980px;
+                margin-top: 165px;
+                rotate: -1deg;
+                }
+                .Text8 {
+                color:#2b2a29;
+                padding: 0px;
+                font-size: 16px;
+                font-family: cursive;
+                margin-left: 1000px;
+                margin-top: 10px;
+                }
+                .Text9 {
+                color:#1f1e1d;
+                padding: 0px;
+                font-size: 10px;
+                font-family: 'Fredoka', sans-serif;
+                margin-left: 1240px;
+                margin-top: 180px;
+                rotate: 1deg;
+                line-height: 0.7;
+                }
+                .Text10 {
+                color:#2b2a29;
+                padding: 0px;
+                font-size: 16px;
+                font-family: cursive;
+                margin-left: 1220px;
+                margin-top: 30px;
+                line-height: 0.5;
+                }
+                .Naiilang{
+                padding: 0px;
+                margin-top: -50px;
+                margin-left: 705px;
+                border-radius: 40px;
+                }
+                .Text11 {
+                color:#2b2a29;
+                padding: 0px;
+                font-size: 20px;
+                font-family: cursive;
+                margin-left: 880px;
+                margin-top: -1550px;
+                line-height: 0.7;
+                }
+                .Text12 {
+                color:#1f1e1d;
+                padding: 0px;
+                font-size: 10px;
+                font-family: 'Fredoka', sans-serif;
+                margin-left: 920px;
+                margin-top: 200px;
+                rotate: 1deg;
+                line-height: 0.7;
+                }
+                .Text13 {
+                color:#2b2a29;
+                padding: 0px;
+                font-size: 20px;
+                font-family: cursive;
+                margin-left: 920px;
+                margin-top: -180px;
+                line-height: 0.7;
+                }
+                .sound {
+                padding: 0px;
+                margin-top: -50px;
+                margin-left: 880px;
+                }
+                .headphones {
+                padding: 0px;
+                margin-top: -530px;
+                margin-left: 1300px;
+                }
+                .starss {
+                padding: 0px;
+                margin-top: -420px;
+                margin-left: 920px;
+                }
+                .Text14 {
+                color:#2b2a29;
+                padding: 0px;
+                font-size: 25px;
+                font-family: cursive;
+                margin-left: 1220px;
+                margin-top: -1520px;
+                line-height: 0.7;
+                rotate: 3deg;
+                }
+                .Text15 {
+                color:#2b2a29;
+                padding: 0px;
+                font-size: 25px;
+                font-family: cursive;
+                margin-left: 1165px;
+                margin-top: -1205px;
+                line-height: 0.7;
+                rotate: -4deg;
+                }
+                .stamp {
+                padding: 0px;
+                margin-top: -340px;
+                margin-left: 900px;
+                }
+            </style>
+        </head>
+        <body>
+            <div class="navbar">
+            <a href="Home page.html">Home</a>
+            <a href="Author's page.html">About Author</a>
+            <a class="active" href="Interest page.html">Interests</a>
+            <a href="Fandom page.html">Fandom</a>
+            <a href="Contacts page.html">Contacts</a>
+            </div>
+
+            <div class="NotebookDance">
+            <img src="C:\Users\Desiree\Downloads\images/NotebookDance.png" alt="NotebookDance" width="1860">
+            </div>
+
+            <div class="Title">
+            <h1>⋆౨ৎ˚⟡˖ ࣪My Interests ! ⋆·˚ ༘ *</h1>
+            </div>
+
+            <div class="Text1">
+            <p>I've been dancing ever since I was a kid and I've grown to</p>
+            <p>have a great passion for it. So when I found out that there</p>
+            <p>was a dance club in Pisay I was thrilled. I tried out for</p>
+            <p>Sayarani during grade 7 and passed. Now I've performed</p>
+            <p>quite a few performances and you can see that through</p>
+            <p>these pictures!</p>
+            </div>
+
+            <div class="Text2">
+            <h1>CTL Musical 2023</h1>
+            </div>
+
+            <div class="Text3">
+            <p>My first performance in Pisay</p>
+            </div>
+
+            <div class="Text4">
+            <h1>ALA Fair sy 2024-2025</h1>
+            </div>
+
+            <div class="Text5">
+            <p>My first ALA fair performance</p>
+            </div>
+
+            <div class="Text6">
+            <h1>Foundation Day sy 2024-2025</h1>
+            </div>
+
+            <div class="Text7">
+            <h1>STEAMFEST Musical 2025</h1>
+            </div>
+
+            <div class="Text8">
+            <p>Best performance to start of 2025!</p>
+            </div>
+
+            <div class="Text9">
+            <h1>PSHSS - Taiwan |</h1>
+            <h1>International Student Exchange</h1>
+            <h1>Program Performance</h1>
+            </div>
+
+            <div class="Text10">
+            <p>Such a fun experience and</p>
+            <p>was able to meet some of the students</p>
+            </div>
+
+            <div class="MusicLaptop">
+            <img src="C:\Users\Desiree\Downloads\images/Music Laptop.png" alt="MusicLaptop" width="1860">
+            </div>
+
+            <div class="Text11">
+            <p>I’ve always loved listening to music because it helps me relax</p>
+            <p>and stay inspired. Over the years, I’ve explored different genres</p>
+            <p>and artists, and it has become a big part of my daily routine.</p>
+            <p>Whether I’m studying, walking, or just unwinding, you’ll almost</p>
+            <p>always catch me with my earphones on</p>
+            </div>
+
+            <div class="Text12">
+            <h1>Now playing...</h1>
+            </div>
+
+            <div class="Naiilang">
+            <img src="https://cdn-images.dzcdn.net/images/cover/2cedcf4c74fcc1b024f9724802ee279c/500x500-000000-80-0-0.jpg" alt="Naiilang" width="200">
+            </div>
+            
+            <div class="Text13">
+            <p>NAIILANG</p>
+            <p>by Le John</p>
+            </div>
+
+            <div class="sound">
+            <img src="C:\Users\Desiree\Downloads\images/Sound.png" alt="sound" width="260">
+            </div>
+            <div class="headphones">
+            <img src="C:\Users\Desiree\Downloads\images/headphones.png" alt="sound" width="260">
+            </div>
+            <div class="starss">
+            <img src="C:\Users\Desiree\Downloads\images/starss.png" alt="starss" width="390">
+            </div>
+
+            <div class="PassportTravel">
+            <img src="C:\Users\Desiree\Downloads\images/PassportTravel.png" alt="PassportTravel" width="1860">
+            </div>
+
+            <div class="Text14">
+            <p>I’ve always enjoyed traveling because it lets me</p>
+            <p> experience new places and cultures. Each trip has</p>
+            <p>given me memories and lessons that I carry with</p>
+            <p>me. Traveling has become something I look forward</p>
+            <p>to whether it’s exploring faraway cities or just</p>
+            <p>visiting nearby spots.</p>
+            </div>
+
+            <div class="stamp">
+            <img src="C:\Users\Desiree\Downloads\images/stamp.png" alt="stamp" width="1080">
+            </div>
+
+            <div class="CamPic">
+            <img src="C:\Users\Desiree\Downloads\images/CamPic.png" alt="CamPic" width="1750">
+            </div>
+
+            <div class="Text15">
+            <p>I developed an interest in photography</p>
+            <p>because I love capturing the places I</p>
+            <p>visit and the moments I experience while</p> 
+            <p>traveling. Taking photos helps me preserve</p> 
+            <p>the memories and beauty of each trip, and</p>
+            <p>it makes every journey feel even more</p>
+            <P>meaningful.</p>
+            </div>
+
+        </body>
+</html> 

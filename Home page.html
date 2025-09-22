@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+        <head>
+            <meta charset="utf-8">
+            <title>Home page</title>
+            <link href='https://fonts.googleapis.com/css?family=Amatic SC' rel='stylesheet'>
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Nunito:ital,wght@0,1000;1,1000&display=swap" rel="stylesheet">
+            <style>
+                body {
+                background-image: radial-gradient(circle,#fffbf0,#fadef1);
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                }
+                .header {
+                background-image: radial-gradient(circle,#8bc8f3,#eaf3fa);
+                display: flex;
+                flex-direction: column;
+                }
+                .Title1 {
+                font-size:25px;
+                text-shadow: 10px 5px 10px rgba(0, 0, 0, 0.15);
+                padding: 5px 10px;
+                color:rgb(255, 255, 255);
+                margin-top: 8px;
+                text-align: center;
+                font-family: 'Nunito', sans-serif;
+                }
+                .header-text {
+                line-height: 1;
+                letter-spacing: -0.5px;
+                }
+                * {box-sizing: border-box}
+                .navbar {
+                width: 100%;
+                background-color: #fff7bb;
+                overflow: auto;
+                }
+                .navbar a {
+                float: left;
+                padding: 10px;
+                color: rgb(255, 255, 255);
+                text-shadow: 2px 2px 5px rgb(54, 54, 54);
+                text-decoration: none;
+                font-size: 16px;
+                width: 20%;
+                text-align: center;
+                font-family: 'Courier New', Courier, monospace;
+                }
+                .navbar a:hover {
+                background-color:#fffce9;
+                border-radius: 20px;
+                }
+                .navbar a.active {
+                background-color:#fcf1a5;
+                }
+                @media screen and (max-width: 500px) {
+                .navbar a {
+                float: none;
+                display: block;
+                width: 100%;
+                text-align: left;
+                }
+                }
+                .icon1 {
+                text-shadow: 2px 2px 5px rgb(54, 54, 54);
+                display: inline-block;
+                vertical-align:2500%;
+                background-color:#fccdcd;
+                border-radius: 16px;
+                box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+                padding: 20px;
+                width: 520px;
+                height: 300px;
+                margin-left: 100px;
+                margin-top: 100px;
+                margin-bottom: 0px;
+                margin-right: 10px;
+                text-align: center;
+                text-align: justify;
+                transition: 0.3s ease;
+                position: relative;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                line-height: 2;
+                }
+                .icon1:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+                }
+                .Text {
+                line-height: 1;
+                }
+                .selfie {
+                display:flex ;
+                padding: 0px;
+                margin-left:280px;
+                margin-top:-165px;
+                margin-bottom: 0px;
+                margin-right: 0px;
+                }
+                .star {
+                display:flex ;
+                padding: 0px;
+                margin-left:260px;
+                margin-top:-210px;
+                margin-bottom: 0px;
+                margin-right: 0px;
+                rotate: 10deg;
+                }
+                .pinkstar {
+                display:flex ;
+                padding: 0px;
+                margin-left:220px;
+                margin-top:-140px;
+                margin-bottom: 0px;
+                margin-right: 0px;
+                }
+                .bow {
+                display:flex ;
+                padding: 0px;
+                margin-left:15px;
+                margin-top:-200px;
+                margin-bottom: 0px;
+                margin-right: 0px;
+                rotate: -8deg;
+                }
+                .exclaim {
+                display:flex ;
+                padding: 0px;
+                margin-left:335px;
+                margin-top:-330px;
+                margin-bottom: 0px;
+                margin-right: 0px;
+                rotate: -10deg;
+                }
+                .cutecat {
+                display:flex ;
+                padding: 0px;
+                margin-left:110px;
+                margin-top:-50px;
+                margin-bottom: 0px;
+                margin-right: 0px;
+                }
+                .flower {
+                display:flex ;
+                padding: 0px;
+                margin-left:-145px;
+                margin-top:-255px;
+                margin-bottom: 0px;
+                margin-right: 0px;
+                }
+                .flower2 {
+                display:flex ;
+                padding: 0px;
+                margin-left:-50px;
+                margin-top:-240px;
+                margin-bottom: 0px;
+                margin-right: 0px;
+                }
+                .icon2 {
+                text-shadow: 2px 2px 5px rgb(54, 54, 54);
+                display: inline-block;
+                vertical-align:2380%;
+                background-color:#c7abd6;
+                border-radius: 16px;
+                box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+                padding: 10px;
+                width: 300px;
+                height: 360px;
+                margin: 0px;
+                text-align: center;
+                text-align: justify;
+                transition: 0.3s ease;
+                position: relative;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                line-height: 2;
+                }
+                .icon2:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+                }
+                .Text2 {
+                line-height:2.5;
+                }
+                .texta{
+                line-height: 0.5;
+                }
+                .mirror {
+                display:flex ;
+                padding: 0px;
+                margin-left:-80px;
+                margin-top:-70px;
+                margin-bottom: 0px;
+                margin-right: 0px;
+                }
+                .diary {
+                display:flex ;
+                padding: 0px;
+                margin-left:115px;
+                margin-top:-240px;
+                margin-bottom: 0px;
+                margin-right: 0px;
+                rotate: -20deg;
+                }
+                .pen {
+                display:flex ;
+                padding: 0px;
+                margin-left:120px;
+                margin-top:-230px;
+                margin-bottom: 0px;
+                margin-right: 0px;
+                rotate: 8deg;
+                }
+                .icon3 {
+                text-shadow: 2px 2px 5px rgb(54, 54, 54);
+                display: inline-block;
+                vertical-align:1765%;
+                background-color:#fff7bd;
+                border-radius: 16px;
+                box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+                padding: 10px;
+                width: 250px;
+                height: 350px;
+                margin-top:0px;
+                margin-bottom:0px;
+                margin-left:-830px;
+                margin-right:0px;
+                align-content: end;
+                text-align: center;
+                text-align: justify;
+                transition: 0.3s ease;
+                position:relative;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                line-height: 2;
+                }
+                .icon3:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+                }
+                .Text3{
+                padding: 0px;
+                margin-bottom: 500px;
+                }
+                .dance {
+                display:flex ;
+                padding: 0px;
+                margin-left:75px;
+                margin-top: 50px;
+                margin-bottom: 0px;
+                margin-right: 0px;
+                }
+                .cam {
+                display:flex ;
+                padding: 0px;
+                margin-left:-90px;
+                margin-top:-190px;
+                margin-bottom: 0px;
+                margin-right: 0px;
+                rotate: -12deg;
+                }
+                .cat {
+                display:flex ;
+                padding: 0px;
+                margin-left:-35px;
+                margin-top:-250px;
+                margin-bottom: 0px;
+                margin-right: 0px;
+                rotate: -12deg;
+                }
+                .note {
+                display:flex ;
+                padding: 0px;
+                margin-left:60px;
+                margin-top:-195px;
+                margin-bottom: 0px;
+                margin-right: 0px;
+                rotate: 13deg;
+                }
+                .suitcase {
+                display:flex ;
+                padding: 0px;
+                margin-left:120px;
+                margin-top: -180px;
+                margin-bottom: 0px;
+                margin-right: 0px;
+                rotate: 7deg;
+                }
+                .icon4 {
+                text-shadow: 2px 2px 5px rgb(54, 54, 54);
+                display: inline-block;
+                vertical-align:1850%;
+                background-color:#a3c9e4;
+                border-radius: 16px;
+                box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+                padding: 10px;
+                width: 250px;
+                height: 350px;
+                margin-top:0px;
+                margin-bottom: 0px;
+                margin-left: 10px;
+                margin-right: 0px;
+                text-align: center;
+                text-align: justify;
+                transition: 0.3s ease;
+                position: relative;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                line-height: 2;
+                }
+                .icon4:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+                }
+                .Text4 {
+                line-height: 0.7;
+                }
+                .Taesan {
+                display:flex ;
+                padding: 0px;
+                margin-left:43px;
+                margin-top:20px;
+                margin-bottom: 0px;
+                margin-right: 0px;
+                }
+                .ZBlight {
+                display:flex ;
+                padding: 0px;
+                margin-left:-70px;
+                margin-top:-170px;
+                margin-bottom: 0px;
+                margin-right: 0px;
+                rotate: -4deg;
+                }
+                .BNDlight {
+                display:flex ;
+                padding: 0px;
+                margin-left:-115px;
+                margin-top:-240px;
+                margin-bottom: 0px;
+                margin-right: 0px;
+                rotate: -5deg;
+                }
+                .tw {
+                display:flex ;
+                padding: 0px;
+                margin-left:-5px;
+                margin-top:-310px;
+                margin-bottom: 0px;
+                margin-right: 0px;
+                rotate: -20deg;
+                }
+                .icon5 {
+                text-shadow: 2px 2px 5px rgb(54, 54, 54);
+                display: inline-block;
+                vertical-align:1420%;
+                background-color:#cdeec8;
+                border-radius: 16px;
+                box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+                padding: 10px;
+                width: 300px;
+                height: 290px;
+                margin-top:0px;
+                margin-bottom: 0px;
+                margin-left: 10px;
+                margin-right: 0px;
+                text-align: center;
+                text-align: justify;
+                transition: 0.3s ease;
+                position: relative;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                line-height: 2;
+                }
+                .icon5:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+                }
+                .Text5 {
+                line-height: 2;
+                }
+                .textc {
+                line-height: 0.5;
+                }
+                .flip {
+                display:flex ;
+                padding: 0px;
+                margin-left:115px;
+                margin-top: -90px;
+                margin-bottom: 0px;
+                margin-right: 0px;
+                rotate: -4deg;
+                }
+                .phone {
+                display:flex ;
+                padding: 0px;
+                margin-left:100px;
+                margin-top: -255px;
+                margin-bottom: 0px;
+                margin-right: 0px;
+                rotate: -4deg;
+                }
+                .file {
+                display:flex ;
+                padding: 0px;
+                margin-left:-30px;
+                margin-top: -250px;
+                margin-bottom: 0px;
+                margin-right: 0px;
+                }
+                .homepic {
+                margin: 0px;
+                display: flex;
+                justify-content: right;
+                margin-left: 0px;
+                margin-right: 100px;
+                margin-top: -1280px;
+                margin-bottom: 0px;
+                }
+            </style>
+        </head>
+        <body>
+            <div class="header">
+                <div class="Title1">
+                <h1 class="header-text">Hey! It’s<br>Ash</h1>
+                </div>
+            </div>
+
+            <div class="navbar">
+            <a class="active" href="Home page.html">Home</a>
+            <a href="Author's page.html">About Author</a>
+            <a href="Interest page.html">Interests</a>
+            <a href="Fandom page.html">Fandom</a>
+            <a href="Contacts page.html">Contacts</a>
+           </div>
+
+           <div class="icon1">
+                    <h3 style="color: rgb(252, 243, 243); font-family: Verdana, Geneva, Tahoma, sans-serif; margin-bottom: 10px;">Hi welcome !</h3>
+                    <div class="Text">
+                    <p style="color: white; text-indent: 30px;">Here you'll get to know me better and learn some</p>
+                    <p style="color: white; text-indent: 30px;">interesting stuff about me.</p>
+                    </div>
+                    <p style="color: white; font-size: 20px;">Click the other pages to learn more!</p>
+                    <div class="selfie">
+                    <img src="C:\Users\Desiree\Downloads\images/selfie.png" alt="me" width="300">
+                    </div>
+                    <div class="star">
+                    <img src="C:\Users\Desiree\Downloads\images/star.png" alt="star" width="180">
+                    </div>
+                    <div class="pinkstar">
+                    <img src="C:\Users\Desiree\Downloads\images/pinkstar.png" alt="pinkstar" width="150">
+                    </div>
+                    <div class="bow">
+                    <img src="C:\Users\Desiree\Downloads\images/bow.png" alt="bow" width="240">
+                    </div>
+                    <div class="exclaim">
+                    <img src="C:\Users\Desiree\Downloads\images/exclaim.png" alt="exclaim" width="150">
+                    </div>
+                    <div class="cutecat">
+                    <img src="C:\Users\Desiree\Downloads\images/cutecat.png" alt="cutecat" width="200">
+                    </div>
+                    <div class="flower">
+                    <img src="C:\Users\Desiree\Downloads\images/flower.png" alt="flower" width="320">
+                    </div>
+                    <div class="flower2">
+                    <img src="C:\Users\Desiree\Downloads\images/flower2.png" alt="flower2" width="200">
+                    </div>
+                </div>
+
+            <div class="icon2">
+                    <h3 style="color: rgb(252, 243, 243); font-family: Verdana, Geneva, Tahoma, sans-serif; margin-bottom: 10px;">About Me!</h3>
+                    <div class="Text2">
+                    <p style="color: white; letter-spacing: -0.2px; text-indent:15px; font-size: 13px;">Wanna know about the author of this website?</p>
+                    <div class="texta">
+                    <p style="color: white; text-indent: 15px; font-size: 16px;">Then check this page out</p>
+                    <p style="color: white; text-indent: 15px; font-size: 16px;">to learn about them!</p>
+                    </div>
+                    <div class="mirror">
+                    <img src="C:\Users\Desiree\Downloads\images/mirror.png" alt="mirror" width="340">
+                    </div>
+                    <div class="diary">
+                    <img src="C:\Users\Desiree\Downloads\images/diary.png" alt="diary" width="270">
+                    </div>
+                    <div class="pen">
+                    <img src="C:\Users\Desiree\Downloads\images/pen.png" alt="pen" width="160">
+                    </div>
+                    </div>
+                </div>
+
+            <div class="icon3">
+                    <div class="Text3">
+                    <h3 style="color: rgb(252, 243, 243); font-family: Verdana, Geneva, Tahoma, sans-serif; margin-bottom: 10px;">Interests</h3>
+                    <p style="color: white; font-size: 13px;">Wanna know my hobbies and interests?</p>
+                    <p style="color: white; font-size: 14px;">check this page to learn some of them!</p>
+                    <div class="dance">
+                    <img src="C:\Users\Desiree\Downloads\images/dance.png" alt="dance" width="185">
+                    </div>
+                    <div class="cam">
+                    <img src="C:\Users\Desiree\Downloads\images/cam.png" alt="cam" width="220">
+                    </div>
+                    <div class="cat">
+                    <img src="C:\Users\Desiree\Downloads\images/cat.png" alt="cat" width="220">
+                    </div>
+                    <div class="note">
+                    <img src="C:\Users\Desiree\Downloads\images/note.png" alt="note" width="100">
+                    </div>
+                    <div class="suitcase">
+                    <img src="C:\Users\Desiree\Downloads\images/suitcase.png" alt="suitcase" width="150">
+                    </div>
+                    </div>
+                </div>
+
+            <div class="icon4">
+                    <h3 style="color: rgb(252, 243, 243); font-family: Verdana, Geneva, Tahoma, sans-serif; margin-bottom: 10px;">Fandoms</h3>
+                    <div class="Text4">
+                    <p style="color: white; text-indent: 15px; font-size: 14px;">Wanna know if we're apart of</p>
+                    <p style="color: white; text-indent: 15px; font-size: 14px;">the same fandoms?</p>
+                    <div class="Taesan">
+                    <img src="C:\Users\Desiree\Downloads\images/Taesan.png" alt="Taesan" width="230">
+                    </div>
+                    <div class="ZBlight">
+                    <img src="C:\Users\Desiree\Downloads\images/ZBlight.png" alt="ZBlight" width="215">
+                    </div>
+                    <div class="BNDlight">
+                    <img src="C:\Users\Desiree\Downloads\images/BNDlight.png" alt="BNDlight" width="230">
+                    </div>
+                    <div class="tw">
+                    <img src="C:\Users\Desiree\Downloads\images/tw.png" alt="tw" width="170">
+                    </div>
+                    </div>
+                </div>
+
+            <div class="icon5">
+                    <h3 style="color: rgb(252, 243, 243); font-family: Verdana, Geneva, Tahoma, sans-serif; margin-bottom: 10px;">Contacts</h3>
+                    <div class="Text5">
+                    <p style="color: white; text-indent: 10px;">Who you gonna call? Ashley!</p>
+                    <div class="textc">
+                    <p style="color: white; text-indent: 10px;">Check out this page to know where</p>
+                    <p style="color: white; text-indent: 10px;">to reach out</p>
+                    </div>
+                    <div class="flip">
+                    <img src="C:\Users\Desiree\Downloads\images/flip.png" alt="flip" width="310">
+                    </div>
+                    <div class="phone">
+                    <img src="C:\Users\Desiree\Downloads\images/phone.png" alt="phone" width="230">
+                    </div>
+                    <div class="file">
+                    <img src="C:\Users\Desiree\Downloads\images/file.png" alt="file" width="210">
+                    </div>
+                    </div>
+                </div>
+
+            
+           <div class="homepic">
+                <img src="C:\Users\Desiree\Downloads\images/mypic.png" alt="My Picture" width="900">
+            </div>
+
+
+        </body>
+</html>
